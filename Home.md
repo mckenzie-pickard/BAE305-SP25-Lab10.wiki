@@ -5,16 +5,31 @@ Welcome to the BAE305-SP25-Lab10 wiki!
 * 23 April 2025
 
 # Summary
+This lab focuses on developing software to efficiently query a water quality database using Python and an LLM AI. The primary objective is to create user-friendly code that can accurately locate specific information within the database, clean the data, and present the results. Students will utilize the pandas library in Python to access and manipulate the data, while Streamlit will be used to develop a web-based application. The expected outcome is a fully functional Streamlit app that enables users to search for a specified contaminant, filter results by value and date, and visualize the data on both a map and as a time-series trend.
 
 ## Materials
+* Computer with internet access
+* Python compiler and IDE like Anaconda Cloud or Google Colab
 
 # Assembly Procedure
+### Part 1: Map It
+* Download the file station.csv and open it with Excel to examine what it contains. Make sure to look at the headers and what information is available in the database.
+* If you're using some sort of cloud service, you have to upload the files to the cloud environment.
+* Use your preferred LLM Ai (ChatGPT, Gemini, etc.) to generate a Python function that accesses the database, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition. 
+* Using the same LLM Ai, create a map that pinpoints the location of every station in the database.
+* If you run into any issues with the code, you can use your preferred LLM Ai to fixe these issues.
 
-### Part 1
-
-### Part 2
+### Part 2: What's Trending
+* Repeat the first 2 steps from Part 1 for the file narrowresult.csv.
+* Use your preferred LLM Ai to generate a Python function that accesses the database, filters
+for a desired water quality characteristic, and plots the results. Each site should be
+represented as a separate line with a different color, where the Y-axis represents the
+measured values and the X-axis represents time. 
+* Use the same LLM Ai to modify the code to where you can ask for 2 characteristics at the same time. 
+* To help with neatness, have one Y-value for one characteristic on the left while the other one on the right to where it makes it easier to read both of them at the same time. 
 
 ### Part 3
+* Open your Github account and leave the tab open. Then go to streamlit.io and click the Free link on the top right corner of the site to access the sign-in page. 
 
 ## Test Procedures
 
