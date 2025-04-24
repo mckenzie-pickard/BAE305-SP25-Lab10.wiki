@@ -58,132 +58,181 @@ pandas
 
 # Results
 
+Prompt 1
+
 |  Goal  | Extract unique water quality measurement site names and their location info from a CSV file |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Using the spreadsheet provided, generate a Python function that accesses the database, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition. |
+
+Prompt 2
 
 |  Goal  | Create a map that pinpoints the location of every monitoring station listed in a dataset |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Create a map that pinpoints the location of every station in the database using the spreadsheet provided. |
 
+Prompt 3
+
 |  Goal  | Generate a function that extracts and displays unique water quality measurement sites from the station.csv file. |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Using the spreadsheet station.csv, use your preferred LLM AI to generate a Python function that accesses the database, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition. |
+
+Prompt 4
 
 |  Goal  | Generate a map that visually represents all station locations based on the station.csv file. |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Use your preferred LLM AI to create a map that pinpoints the location of every station in the database. |
 
+Prompt 5
+
 |  Goal  | Generate a function that filters for a specific water quality characteristic and plots its measurements over time per site. |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Using the narrowresults2.csv file: generate a Python function that accesses the database, filters for a desired water quality characteristic, and plots the results. Each site should be represented as a separate line with a different color, where the Y-axis represents the measured values and the X-axis represents time. |
+
+Prompt 6
 
 |  Goal  | Extend the previous plotting function to allow comparison of two water quality characteristics in a single visualization. |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Ask the LLM AI to modify the code such that you can ask for two characteristics at the same time. |
 
+Prompt 7
+
 |  Goal  | List all available water quality characteristics present in the dataset. |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Identify characteristic names from the file. |
+
+Prompt 8
 
 |  Goal  |  Update the plotting function to display measurements for two characteristics on the same graph, with site-characteristic combinations as unique lines. |
 | ----- | ----- |
 | Model | GPT-4-turbo (ChatGPT) |
 | Prompt | Modify the code such that you can ask for two characteristics at the same time using narrowresults2. |
 
+Prompt 9
+
 |  Goal  | Allow the user to input characteristics (1–2) and have the graph plot accordingly. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | using the code provided, change it to where it allows us to type a characteristic or 2 and have it plot a graph |
+
+Prompt 10
 
 |  Goal  | Find another way to prompt user input for characteristics. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | is there another way? |
 
+Prompt 11
+
 |  Goal  | Fix code to properly prompt user for input inside Jupyter Notebook. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | using the 2nd previous code, it isn't working |
+
+Prompt 12
 
 |  Goal  | Ensure that a prompt appears for user to input characteristics. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | its not giving me the prompt to type a characteristic |
 
+Prompt 13
+
 |  Goal  | Correct and finalize code for Jupyter Notebook usage with input. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | fix the previous code as if i were to input it into Jupyter notebook |
+
+Prompt 14
 
 |  Goal  | Add characteristic input prompt functionality to existing code |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | make the code to where the user is asked what characteristics 1-2 to put into the graph |
 
+Prompt 15
+
 |  Goal  | Ensure prompt actually appears and functions for user input. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | still not seeing the prompt |
+
+Prompt 16
 
 |  Goal  | Switch the X and Y axes in the graph from previous code. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | using the code I provided, switch the axis on the graph |
 
+Prompt 17
+
 |  Goal  | Keep date on X-axis and put each Y characteristic on opposite sides of graph. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | change the code to where the x axis is the date and the y axis has the measured values. each characteristic y value is on a separate side (left and right) |
+
+Prompt 18
 
 |  Goal  | Reduce the number of Y-axis tick values for better clarity. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | for the y values, use less values instead use broaded values so its less cluttered on the sides |
 
+Prompt 19
+
 |  Goal  | Develop a Streamlit app that allows uploading and filtering data with map and trends. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | develop a Streamlit app that allows the user to upload both databases used in Part 1 and 2, to search for a contaminant in the databases. Once a contaminant has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the contaminant within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown. I will provide the codes in a second |
+
+Prompt 20
 
 |  Goal  | Clarify what Python packages need to be installed for the app to work. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | in the code what do i need to install (ex. pip install folium) |
 
+Prompt 21
+
 |  Goal  | Fix undefined folium_static and plot_map errors. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | folium_static and plot_map are undefined |
+
+Prompt 22
 
 |  Goal  | Debug two issues: map not updating after characteristic selection and a type error. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | I am having two issues that I can see. First, The map is not updating after I select the characteristic. Second I got this error: TypeError: '<=' not supported between instances of 'str' and 'float' Can you help me debug? |
 
+Prompt 23
 |  Goal  | Fix the issue with map not updating and type error still persisting. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | still having the same issue |
+
+Prompt 24
 
 |  Goal  | Fix KeyError caused by pandas.Timestamp object. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | KeyError: <class 'pandas._libs.tslibs.timestamps.Timestamp'> this came from the code |
 
+Prompt 25
+
 |  Goal  | Resolve KeyError related to pandas._libs.tslibs.timestamps.Timestamp when running app. |
 | ----- | ----- |
 | Model | GPT-4 |
 | Prompt | when running the app, i got the error KeyError: <class'pandas._libs.tslibs.timestamps.Timestamp'> |
 
-### Part 1
+### Part 1 Code
 ~~~~
 
 # First, install the folium package
@@ -237,7 +286,7 @@ map_display
 
 ~~~~
 
-### Part 2
+### Part 2 Code
 ~~~~
 import pandas as pd
 import matplotlib.pyplot as plt
