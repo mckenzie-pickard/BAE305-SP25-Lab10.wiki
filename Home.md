@@ -1,5 +1,24 @@
 Welcome to the BAE305-SP25-Lab10 wiki!
+# Lab Report for Lab 10 of BAE 305 Spring 2025
+# Lab 10: Python
+* By: McKenzie Pickard
+* 23 April 2025
 
+# Summary
+
+## Materials
+
+# Assembly Procedure
+
+### Part 1
+
+### Part 2
+
+### Part 3
+
+## Test Procedures
+
+# Results
 
 |  Goal  | Extract unique water quality measurement site names and their location info from a CSV file |
 | ----- | ----- |
@@ -126,11 +145,6 @@ Welcome to the BAE305-SP25-Lab10 wiki!
 | Model | GPT-4 |
 | Prompt | when running the app, i got the error KeyError: <class'pandas._libs.tslibs.timestamps.Timestamp'> |
 
-
-
-
-
-
 ### Part 1
 ~~~~
 
@@ -240,3 +254,6 @@ plot_dual_characteristics("narrowresult.csv", ["Mercury", "Nickel"])
 
 ~~~~
 
+# Discussion
+
+# Conclusion
