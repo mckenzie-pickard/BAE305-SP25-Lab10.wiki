@@ -348,9 +348,18 @@ Repository Link for Part 3: https://github.com/mckenzie-pickard/BAE305-SP25-Lab1
 Website for App: https://lab10pt3-pickard.streamlit.app/ 
 
 # Discussion
-In part 2, I thought we needed to have an interactive part of the code, so some of the prompts were me searching up different ways to do the mapping part of the code. Later on, I ended up just scraping some of them and going back to my original one, which is shown in the results. 
+### Reviewing the Results
+* Issues I had 
 
-In part 3, for the app, I tried figuring out the issue with the second part of the code, but It kept giving me the same 3 Key Errors on loop. After the third loop of troubleshooting, I just let it be as I couldn't figure it out. The errors were with the <class'pandas._libs.tslibs.timestamps.Timestamp'>, KeyError: "['LatitudeMeasure', 'LongitudeMeasure'] not in index", and KeyError: 'LatitudeMeasure'.
+In Part 2, I initially believed that the code required an interactive component, which led me to explore various approaches for implementing the mapping functionality. As a result, several of the prompts reflect this exploratory process. However, after testing different methods, I ultimately decided to revert to my original approach, which is the one presented in the final results.
+
+In Part 3, while working on the app, I encountered persistent issues with the second section of the code. Despite multiple troubleshooting attempts, I consistently ran into three recurring errors. These included a type-related issue with <class 'pandas._libs.tslibs.timestamps.Timestamp'>, as well as two KeyErrors: "['LatitudeMeasure', 'LongitudeMeasure'] not in index" and 'LatitudeMeasure'. After several iterations of debugging, I was unable to resolve the issues and chose to proceed without a complete solution for that section.
+
+* Discussing the Results
+
+Through this lab, we gained valuable insights into how the fusion of traditional programming techniques and modern AI tools can revolutionize data analysis, making it both more efficient and widely accessible. By analyzing substantial and often unstructured water quality data, we learned the fundamental importance of data cleaning and filtering in generating meaningful insights. The pandas library enabled us to pinpoint specific variables, identify trends, and transform raw data into practical information.
+
+The integration of an LLM AI throughout the coding process was particularly impactful, accelerating the development and debugging of Python functions while offering insightful suggestions for code optimization. Furthermore, using Streamlit to develop a user-friendly interface highlighted the importance of democratizing technical tools for individuals without specialized knowledge. Overall, this lab effectively demonstrated the power of AI and web-based platforms to democratize data analysis and enhance the communication of scientific findings.
 
 
 # Conclusion
