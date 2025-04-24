@@ -254,6 +254,9 @@ plot_dual_characteristics("narrowresult.csv", ["Mercury", "Nickel"])
 
 ~~~~
 
+### Part 3
+Repository Link for Part 3: https://github.com/mckenzie-pickard/BAE305-SP25-Lab10-PT3/tree/main 
+
 # Discussion
 
 # Conclusion
