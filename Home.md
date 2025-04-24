@@ -29,9 +29,32 @@ measured values and the X-axis represents time.
 * To help with neatness, have one Y-value for one characteristic on the left while the other one on the right to where it makes it easier to read both of them at the same time. 
 
 ### Part 3
-* Open your Github account and leave the tab open. Then go to streamlit.io and click the Free link on the top right corner of the site to access the sign-in page. 
+* Open your Github account and leave the tab open. Then go to streamlit.io and click the Free link on the top right corner of the site to access the sign-in page. Sign in with your GitHub as this will make it easier to work on. 
+* Authorize Streamlit Community Cloud to access your GitHub account and verify your email account. Authorize Streamlit's access again and finish setting up your account. 
+* Switch to the tab of your GitHub account and create a new public repository to store your app code. 
+* Within the main branch, add/create a new empty file named streamlit_app.py and then commit the changes.
+* In the Streamlit portal, click on "Create App" in the top right corner and select "Deploy a public app from GitHub".
+* In the repository field, select or type the name of the Repository created for your app. Choose the main branch and select the file you just created as the Main file path. 
+* Modify the App URL Field name. Make sure the URL is something easy to remember. 
+* Click "Deploy" and you will get a blank page after it finishes creating the app. Double check that the URL title is the same one you modified. 
+* Click the pencil icon, which is the edit button, and wait for the GitHub Codespaces environment to be created. 
+* Use the same preferred LLM Ai from the last 2 parts to help you generate the app for Streamlit and copy paste the result under the streamlit_app.py file in your GitHub. As soon as the new code it typed and confirmed in, you can run the app to see if it worked. 
+* In the codespace, you'll be able to use the simple browser window to test your app. 
+* You will have to install the libraries you want to use every time you open this codespaces environment. 
+* You can use the LLM Ai from before to troubleshoot any issues you run into while modifying the app. 
+* After testing the app, add a file "requirements.txt" to your repository. In the file, make a list of the libraries you need to install. Type each library in a separate line, save it, write a comment/message, and then commit the file. It won't go through without the message. 
 
 ## Test Procedures
+* Make sure when uploading the files into the streamlit app website that the files are the exact ones "station.csv" and "narrowresult.csv" and not a copy of them.
+* In your requirements.txt file, format the library installations separately, one installation in each line. 
+~~~~
+streamlit
+folium
+streamlit-folium
+matplotlib
+pandas
+~~~~
+* When troubleshooting the app, use the codespace from the streamlit to make it easier to edit.
 
 # Results
 
@@ -270,10 +293,18 @@ plot_dual_characteristics("narrowresult.csv", ["Mercury", "Nickel"])
 ~~~~
 
 ### Part 3
-Repository Link for Part 3: https://github.com/mckenzie-pickard/BAE305-SP25-Lab10-PT3/tree/main 
+Repository Link for Part 3: https://github.com/mckenzie-pickard/BAE305-SP25-Lab10-PT3/tree/main
+* The code for part 3 is in the repository link given under "streamlit_app.py". 
 
 Website for App: https://lab10pt3-pickard.streamlit.app/ 
 
 # Discussion
+In part 2, I thought we needed to have an interactive part of the code, so some of the prompts were me searching up different ways to do the mapping part of the code. Later on, I ended up just scraping some of them and going back to my original one, which is shown in the results. 
+
+In part 3, for the app, I tried figuring out the issue with the second part of the code, but It kept giving me the same 3 Key Errors on loop. After the third loop of troubleshooting, I just let it be as I couldn't figure it out. The errors were with the <class'pandas._libs.tslibs.timestamps.Timestamp'>, KeyError: "['LatitudeMeasure', 'LongitudeMeasure'] not in index", and KeyError: 'LatitudeMeasure'.
+
 
 # Conclusion
+This lab provided hands-on experience in integrating Python, AI, and web-based tools to address real-world data analysis challenges. Through the use of the pandas library, we developed essential skills in cleaning, filtering, and analyzing complex water quality datasets. By leveraging an LLM AI, we efficiently generated and refined Python functions to extract and visualize critical environmental data.
+
+The culminating task of building a Streamlit web application not only reinforced our understanding of data manipulation and visualization but also introduced modern deployment techniques using GitHub and cloud-based development environments. This lab highlighted the growing importance of AI-assisted coding in data science workflows and demonstrated how user-friendly tools like Streamlit can bridge the gap between technical data analysis and accessible, public-facing applications.
